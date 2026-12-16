@@ -86,10 +86,10 @@ One-to-many relationships on `customer_id`, `order_id` and `product_id`, with a 
 ![Customers and Operations](images/page2_customers_operations.png)
 
 ### Tableau Public: Page 1, Sales Overview
-![Tableau Sales Overview](tableau/page1_sales_overview.png)
+![Tableau Sales Overview](page1_sales_overview.png)
 
 ### Tableau Public: Page 2, Operations & Customers
-![Tableau Operations and Customers](tableau/page2_operations.png)
+![Tableau Operations and Customers](page2_operations.png)
 
 🔗 [Open the live interactive Tableau dashboard](https://public.tableau.com/app/profile/rahul.ballidav/viz/indian_ecommerce/SalesOverview)
 
