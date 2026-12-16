@@ -147,7 +147,6 @@ One-to-many relationships on `customer_id`, `order_id` and `product_id`, with a 
 ├── README.md
 ├── indian_ecommerce_analysis.sql        # schema, load, validation, 55 queries
 ├── Indian_Ecommerce_Documentation.docx  # model, DAX measures, columns, cleaning, findings
-├── indian_ecommerce_dashboard.pbix      # Power BI dashboard
 ├── bazaar_theme.json                    # custom Power BI theme
 ├── images/
 │   ├── page1_business_overview.png
@@ -162,7 +161,7 @@ One-to-many relationships on `customer_id`, `order_id` and `product_id`, with a 
 
 1. Put the eight CSV files in the folder returned by `SHOW VARIABLES LIKE 'secure_file_priv';`.
 2. Run `indian_ecommerce_analysis.sql` from top to bottom in MySQL Workbench (change the file paths in Part 2 if needed).
-3. Open `indian_ecommerce_dashboard.pbix` in Power BI Desktop, then Home → Transform data → Data source settings, and point it to your MySQL server (`localhost`, database `indian_ecommerce`).
+3. The Power BI file is not included in this repo because of its size; the dashboard screenshots are in the Dashboard section above. To rebuild it, connect Power BI Desktop to your MySQL server (`localhost`, database `indian_ecommerce`) and follow the data model described above.
 4. To explore the Tableau version, open the live link above, or open `Tableau/indian.ecommerce.twbx` in Tableau Public / Tableau Desktop (the workbook is packaged with its data).
 
 ## ⚠️ Limitations
