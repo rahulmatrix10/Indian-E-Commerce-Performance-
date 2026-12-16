@@ -86,10 +86,10 @@ One-to-many relationships on `customer_id`, `order_id` and `product_id`, with a 
 ![Customers and Operations](images/page2_customers_operations.png)
 
 ### Tableau Public: Page 1, Sales Overview
-![Tableau Sales Overview](page1_sales_overview.png)
+![Tableau Sales Overview](Tableau/page1_sales_overview.png)
 
 ### Tableau Public: Page 2, Operations & Customers
-![Tableau Operations and Customers](page2_operations.png)
+![Tableau Operations and Customers](Tableau/page2_operations.png)
 
 🔗 [Open the live interactive Tableau dashboard](https://public.tableau.com/app/profile/rahul.ballidav/viz/indian_ecommerce/SalesOverview)
 
@@ -152,8 +152,8 @@ One-to-many relationships on `customer_id`, `order_id` and `product_id`, with a 
 ├── images/
 │   ├── page1_business_overview.png
 │   └── page2_customers_operations.png
-└── tableau/
-    ├── indian_ecommerce.twbx            # Tableau workbook
+└── Tableau/
+    ├── indian.ecommerce.twbx            # Tableau workbook
     ├── page1_sales_overview.png
     └── page2_operations.png
 ```
@@ -163,7 +163,7 @@ One-to-many relationships on `customer_id`, `order_id` and `product_id`, with a 
 1. Put the eight CSV files in the folder returned by `SHOW VARIABLES LIKE 'secure_file_priv';`.
 2. Run `indian_ecommerce_analysis.sql` from top to bottom in MySQL Workbench (change the file paths in Part 2 if needed).
 3. Open `indian_ecommerce_dashboard.pbix` in Power BI Desktop, then Home → Transform data → Data source settings, and point it to your MySQL server (`localhost`, database `indian_ecommerce`).
-4. To explore the Tableau version, open the live link above, or open `tableau/indian_ecommerce.twbx` in Tableau Public / Tableau Desktop (the workbook is packaged with its data).
+4. To explore the Tableau version, open the live link above, or open `Tableau/indian.ecommerce.twbx` in Tableau Public / Tableau Desktop (the workbook is packaged with its data).
 
 ## ⚠️ Limitations
 
